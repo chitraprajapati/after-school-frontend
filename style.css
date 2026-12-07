@@ -1,0 +1,23 @@
+body {
+  background-color: #f4f7fb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #64cadc, #0f4574);
+}
+
+.lesson-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lesson-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.12) !important;
+}
+
+.icon-box {
+  width: 56px;
+  height: 56px;
+  background-color: #e0e7ff;
+}
